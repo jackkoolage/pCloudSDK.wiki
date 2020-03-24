@@ -21,6 +21,9 @@
 
 
 ```vb.net
+Await pCloudSDK.Authentication.Register("name@domian.com", "123465#")
+Await pCloudSDK.Authentication.GetAuthToken("name@domian.com", "123465#")
+
 Try
     Dim client As pCloudSDK.IClient = New pCloudSDK.PClient("username", "password", New pCloudSDK.ConnectionSettings With {.CloseConnection = True, .TimeOut = TimeSpan.FromMinutes(80), .Proxy = New ProxyConfig With {.SetProxy = True, .ProxyIP = "127.0.0.1", .ProxyPort = 80, .ProxyUsername = "user", .ProxyPassword = "123456"}})
 
