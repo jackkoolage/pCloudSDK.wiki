@@ -17,7 +17,101 @@
 
 # List of functions:
 **Token**
+1. Register
+1. GetAuthToken
 
+**Account**
+1. IP
+1. ListInvites
+1. GetRegistrationPageUrl
+1. GetCurrentServer
+1. DeleteToken
+1. ListTokens
+1. ChangeMail
+1. UserInfo
+1. ResendActivationMail
+
+**Files**
+1. ThumbnailUrl
+1. CompressAsync
+1. Copy
+1. DownloadAsZip
+
+**File**
+Public
+Thumbnail
+ThumbnailUrl
+CopyThumbnail
+VideoToMp3
+AudioDirectUrl
+ChangesHistory
+CompressAsync
+UnCompressTaskProgress
+UnCompressAsync
+DirectUrl
+VideoDirectUrl
+VideoResolutionUrls
+Checksum
+Move
+Rename
+Delete
+Copy
+ZipBytesArray
+
+**Folder**
+Public
+DirectZipUrl
+CompressAsync
+CompressTaskProgress
+ListSubFoldersTree
+List
+ListWithoutFiles
+ListWithoutShared
+Create
+CreateIfNotExists
+Rename
+Copy
+Delete
+Move
+UploadRemoteAsync
+UploadRemote
+UploadRemoteMultipleAsync
+UploadRemoteMultiple
+UploadRemoteReportProgress
+UploadLocal
+
+**Folders**
+1. CompressAsync
+
+**Publics**
+Metadata
+SingleFileDirectUrl
+FileInFolderDirectUrl
+SaveToMyAccount
+SaveToMyAccount
+List
+ListWithoutMetadata
+DownloadAsZip
+DirectZipUrl
+Thumbnail
+ThumbnailUrl
+CopyThumbnail
+CopyZip
+VideoResolutionUrls
+VideoResolutionUrls
+AudioDirectUrl
+AudioDirectUrl
+ChangeFilePosition
+Rename
+List
+Clear
+Remove
+Add
+Metadata
+Delete
+Create
+Create
+Public
 
 
 ```vb.net
