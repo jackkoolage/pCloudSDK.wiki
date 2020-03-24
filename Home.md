@@ -115,7 +115,7 @@
 1. Public
 
 # CodeMap:
-![codemap](https://i.postimg.cc/3JryFtFg/dz-codemap.png)
+![codemap](https://i.postimg.cc/bJ6Y9FW3/pc-codemap.png)
 
 # Code simple:
 ```vb.net
