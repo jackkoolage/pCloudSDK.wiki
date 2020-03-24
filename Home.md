@@ -38,82 +38,86 @@
 1. DownloadAsZip
 
 **File**
-Public
-Thumbnail
-ThumbnailUrl
-CopyThumbnail
-VideoToMp3
-AudioDirectUrl
-ChangesHistory
-CompressAsync
-UnCompressTaskProgress
-UnCompressAsync
-DirectUrl
-VideoDirectUrl
-VideoResolutionUrls
-Checksum
-Move
-Rename
-Delete
-Copy
-ZipBytesArray
+1. Public
+1. Thumbnail
+1. ThumbnailUrl
+1. CopyThumbnail
+1. VideoToMp3
+1. AudioDirectUrl
+1. ChangesHistory
+1. CompressAsync
+1. UnCompressTaskProgress
+1. UnCompressAsync
+1. DirectUrl
+1. VideoDirectUrl
+1. VideoResolutionUrls
+1. Checksum
+1. Move
+1. Rename
+1. Delete
+1. Copy
+1. ZipBytesArray
 
 **Folder**
-Public
-DirectZipUrl
-CompressAsync
-CompressTaskProgress
-ListSubFoldersTree
-List
-ListWithoutFiles
-ListWithoutShared
-Create
-CreateIfNotExists
-Rename
-Copy
-Delete
-Move
-UploadRemoteAsync
-UploadRemote
-UploadRemoteMultipleAsync
-UploadRemoteMultiple
-UploadRemoteReportProgress
-UploadLocal
+1. Public
+1. DirectZipUrl
+1. CompressAsync
+1. CompressTaskProgress
+1. ListSubFoldersTree
+1. List
+1. ListWithoutFiles
+1. ListWithoutShared
+1. Create
+1. CreateIfNotExists
+1. Rename
+1. Copy
+1. Delete
+1. Move
+1. UploadRemoteAsync
+1. UploadRemote
+1. UploadRemoteMultipleAsync
+1. UploadRemoteMultiple
+1. UploadRemoteReportProgress
+1. UploadLocal
 
 **Folders**
 1. CompressAsync
 
 **Publics**
-Metadata
-SingleFileDirectUrl
-FileInFolderDirectUrl
-SaveToMyAccount
-SaveToMyAccount
-List
-ListWithoutMetadata
-DownloadAsZip
-DirectZipUrl
-Thumbnail
-ThumbnailUrl
-CopyThumbnail
-CopyZip
-VideoResolutionUrls
-VideoResolutionUrls
-AudioDirectUrl
-AudioDirectUrl
-ChangeFilePosition
-Rename
-List
-Clear
-Remove
-Add
-Metadata
-Delete
-Create
-Create
-Public
+1. Metadata
+1. SingleFileDirectUrl
+1. FileInFolderDirectUrl
+1. SaveToMyAccount
+1. SaveToMyAccount
+1. List
+1. ListWithoutMetadata
+1. DownloadAsZip
+1. DirectZipUrl
+1. Thumbnail
+1. ThumbnailUrl
+1. CopyThumbnail
+1. CopyZip
+1. VideoResolutionUrls
+1. VideoResolutionUrls
+1. AudioDirectUrl
+1. AudioDirectUrl
 
+**Playlists**
+1. ChangeFilePosition
+1. Rename
+1. List
+1. Clear
+1. Remove
+1. Add
+1. Metadata
+1. Delete
+1. Create
+1. Public
 
+# CodeMap:
+![codemap](https://i.postimg.cc/3JryFtFg/dz-codemap.png)
+
+# Code simple:
 ```vb.net
 Await pCloudSDK.Authentication.Register("name@domian.com", "123465#")
 Await pCloudSDK.Authentication.GetAuthToken("name@domian.com", "123465#")
